@@ -12,6 +12,7 @@ import FAQ from "./pages/FAQ";
 import Contact from "./pages/Contact";
 import Constitution from "./pages/Constitution";
 import International from "./pages/International";
+import CorporateLearning from "./pages/CorporateLearning";
 import NotFound from "./pages/NotFound";
 
 
@@ -34,6 +35,7 @@ const App = () => (
           <Route path="/constitution" element={<Constitution />} />
           <Route path="/international" element={<International />} />
 
+          <Route path="/corporate-learning" element={<CorporateLearning />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

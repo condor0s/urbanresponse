@@ -283,6 +283,18 @@ const Index = () => {
         </div>
       </section>
 
+      {/* Corporate Learning teaser */}
+      <Section background="darker">
+        <div style={{ display: "flex", flexWrap: "wrap", gap: "32px", alignItems: "center", padding: "48px 40px", backgroundColor: "#141414", borderLeft: "4px solid #fe4e00", borderRadius: "4px" }}>
+          <div style={{ flex: "1 1 480px" }}>
+            <p style={{ fontSize: "14px", fontWeight: 600, textTransform: "uppercase", letterSpacing: "3px", color: "#fe4e00", marginBottom: "12px" }}>Για εταιρείες & οργανισμούς</p>
+            <h2 style={{ fontSize: "30px", color: "#f5f5f5", marginBottom: "16px" }}>Corporate Learning & Team Development</h2>
+            <p style={{ fontSize: "16px", color: "#a3a3a3", lineHeight: 1.7 }}>Βιωματική εκπαίδευση που ενισχύει την παρατήρηση, την επικοινωνία, τη συνεργασία και τη λήψη αποφάσεων.</p>
+          </div>
+          <Link to="/corporate-learning" style={{ display: "inline-flex", padding: "16px 32px", backgroundColor: "#fe4e00", color: "#ffffff", fontSize: "14px", fontWeight: 600, textTransform: "uppercase", letterSpacing: "1px", textDecoration: "none", borderRadius: "4px" }}>→ Δείτε το πρόγραμμα</Link>
+        </div>
+      </Section>
+
       {/* Final CTA */}
       <Section background="dark">
         <div 
